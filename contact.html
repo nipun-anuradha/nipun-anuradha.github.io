@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Nipun Anuradha</title>
+<meta name="description" content="Contact Nipun Anuradha by email, LinkedIn, or GitHub, and download the CV.">
+<meta name="theme-color" content="#0e1116">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact | Nipun Anuradha">
+<meta property="og:description" content="Contact Nipun Anuradha by email, LinkedIn, or GitHub, and download the CV.">
+<meta property="og:image" content="assets/images/profile.jpg">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="progress" aria-hidden="true"></div>
+<header id="site-header"></header>
+<main id="main">
+
+<section id="contact" class="section top"><div class="container">
+  <h1 class="h1">Contact &amp; resume</h1>
+  <p class="muted">Open to software engineering, IT support, infrastructure, and junior developer roles.</p>
+  <div class="contact-grid">
+    <div class="card stackcol">
+      <a class="row" data-p-href="mailto"><i data-lucide="mail"></i><span data-p="email"></span></a>
+      <a class="row" data-p-href="linkedin" target="_blank" rel="noopener"><i data-lucide="linkedin"></i>LinkedIn</a>
+      <a class="row" data-p-href="github" target="_blank" rel="noopener"><i data-lucide="github"></i>GitHub</a>
+      <p class="row"><i data-lucide="map-pin"></i><span data-p="location"></span></p>
+      <a class="btn primary" data-p-href="cv" download><i data-lucide="download"></i>Download CV</a>
+    </div>
+    <form id="contact-form" class="card" novalidate>
+      <p class="muted small">This form opens your email app with the message filled in. Nothing is sent to a server.</p>
+      <label>Name<input name="name" required autocomplete="name"></label>
+      <label>Your email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Subject<input name="subject" required></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button class="btn primary" type="submit"><i data-lucide="send"></i>Open in email app</button>
+      <p id="form-note" class="small" role="status"></p>
+    </form>
+  </div>
+</div></section>
+</main>
+<footer id="site-footer"></footer>
+<button id="to-top" aria-label="Back to top" hidden><i data-lucide="arrow-up"></i></button>
+<dialog id="modal" aria-label="Details"><button class="modal-close" aria-label="Close"><i data-lucide="x"></i></button><div id="modal-body"></div></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script src="js/data/personal.js"></script>
+<script src="js/data/skills.js"></script>
+<script src="js/data/experience.js"></script>
+<script src="js/data/education.js"></script>
+<script src="js/data/projects.js"></script>
+<script src="js/data/hobbies.js"></script>
+<script src="js/data/certificates.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

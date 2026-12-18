@@ -1,0 +1,21 @@
+@media (max-width:1100px){
+  .menu-btn{display:grid}
+  .nav{position:absolute;left:0;right:0;top:64px;margin:0;background:var(--bg);border-bottom:1px solid var(--line);max-height:0;overflow:hidden;opacity:0;transition:max-height .35s ease,opacity .25s}
+  .nav.open{max-height:80vh;opacity:1;overflow:auto}
+  .nav ul{flex-direction:column;padding:10px 20px 16px;gap:0}
+  .nav a{padding:12px 4px;font-size:1rem;border-bottom:1px solid var(--line)}.nav a::after{display:none}.nav a.active{color:var(--accent)}
+  .actions{margin-left:auto}
+  .g5{grid-template-columns:repeat(2,1fr)}.g4{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:900px){
+  .hero{padding:40px 0 64px}.hero-grid,.about-grid,.edu,.contact-grid{grid-template-columns:1fr;gap:32px}
+  .portrait{max-width:380px;width:100%}.hero .portrait{order:-1;max-width:260px}
+  .g3,.g2{grid-template-columns:1fr 1fr}.section{padding:64px 0}
+}
+@media (max-width:600px){
+  .g2,.g3,.g4,.g5,.stats{grid-template-columns:1fr}
+  .logo span{display:none}.actions .btn{padding:8px 12px}
+  .cta{padding:22px}.btn-row .btn{flex:1 1 100%;justify-content:center}
+  .timeline{padding-left:18px}.exp::before{left:-24px}.exp-top .meta{margin-left:0;width:100%}
+  #modal-body{padding:18px}
+}
