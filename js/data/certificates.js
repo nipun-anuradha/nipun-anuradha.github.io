@@ -47,7 +47,7 @@ window.CERTIFICATES = [
     description: ""
   },
   {
-    title: "Algothithmic Coading Challenge",
+    title: "Algorithmic Coading Challenge",
     issuer: "Sri Lanka Technological Campus",
     category: "Software Engineering & Development",
     image: "assets/certificates/python.png",
