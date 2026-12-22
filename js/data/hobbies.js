@@ -20,7 +20,9 @@ window.HOBBIES = [
     description: "Training in fitness, coordination, self-control and respect for technique.",
     image: "assets/images/hobbies/martial-arts.svg",
     achievements: [
-      { title: "Wing-tsjun (Kung fu)", year: "2025", image: "assets/achievements/swimming-competition.jpg", pdf: "" },
+      { title: "Wing tsjun - 1st (Kung fu)", year: "2023", image: "assets/achievements/L1.png", pdf: "" },
+      { title: "Wing tsjun - 2nd (Kung fu)", year: "2024", image: "assets/achievements/L2.png", pdf: "" },
+      { title: "Wing tsjun - 3rd (Kung fu)", year: "2025", image: "assets/achievements/L3.png", pdf: "" },
     ]
   },
 ];
